@@ -4,6 +4,8 @@ Agent-native CLI harness for **Microsoft Office** (Word / Excel / PowerPoint) on
 
 `cli-agnet` follows the `cli-anything` design pattern: a structured, stateless-looking CLI in front of a stateful project model, with a real-software COM renderer at the edge. It is a clean, MS-Office-only implementation — no WPS dependency.
 
+本项目受 [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) 与 [yb2460/harness-anything](https://github.com/yb2460/harness-anything) 启发，目标是生成适合 Microsoft Office 用户直接使用的 Office 版本（Word / Excel / PowerPoint）。
+
 ## Why
 
 - **Structured, not pixel-based**: commands map to COM objects (cells, paragraphs, slides), not screenshots and clicks.
@@ -116,6 +118,19 @@ Unit tests require no Office install. COM rendering is verified manually on a Wi
 - Windows-only for `render`; the project model and tests are cross-platform.
 - Requires a real Microsoft Office installation — it does not use LibreOffice or WPS.
 - Early stage (v0.1.0). Chart/table COM calls should be smoke-tested on your Office version before production use.
+
+## 外部资源
+
+项目中资源来自互联网上其他开源项目（具体以不同目录的说明为准），这里主要进行一些整合和备份。对于此类资源，无法对使用过程中出现的任何问题进行解答，您需要联系原作者。
+
+地址：https://github.com/HKUDS/CLI-Anything
+
+## 感谢
+
+以下排名不分先后
+
+- [@HKUDS](https://github.com/HKUDS) — [CLI-Anything](https://github.com/HKUDS/CLI-Anything)
+- [@yb2460](https://github.com/yb2460) — [harness-anything](https://github.com/yb2460/harness-anything)
 
 ## License
 
